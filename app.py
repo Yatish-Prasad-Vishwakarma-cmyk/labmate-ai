@@ -96,6 +96,50 @@ st.markdown("""
 <style>
 .stApp {
     background: #F4F7F5;
+    color: #143D32;
+}
+
+/* Force dark, readable text on the light main workspace */
+[data-testid="stAppViewContainer"] h1,
+[data-testid="stAppViewContainer"] h2,
+[data-testid="stAppViewContainer"] h3,
+[data-testid="stAppViewContainer"] h4,
+[data-testid="stAppViewContainer"] p,
+[data-testid="stAppViewContainer"] label,
+[data-testid="stAppViewContainer"] .stCaption,
+[data-testid="stAppViewContainer"] li {
+    color: #143D32;
+}
+
+/* Keep hero banner text white */
+.hero-box h1, .hero-box h2, .hero-box p, .hero-title, .hero-sub {
+    color: #FFFFFF !important;
+}
+
+/* Make inputs, file uploader & expanders white with dark text */
+[data-testid="stAppViewContainer"] input,
+[data-testid="stAppViewContainer"] textarea {
+    background-color: #FFFFFF !important;
+    color: #143D32 !important;
+    border: 1px solid #CFDAD3 !important;
+}
+
+[data-testid="stFileUploader"] section {
+    background-color: #FFFFFF !important;
+    border: 1px dashed #9EB5A9 !important;
+    color: #143D32 !important;
+}
+
+[data-testid="stExpander"] {
+    background-color: #FFFFFF !important;
+    border: 1px solid #DDE7E1 !important;
+    border-radius: 10px;
+}
+
+[data-testid="stExpander"] summary,
+[data-testid="stExpander"] summary p {
+    color: #143D32 !important;
+    font-weight: 600 !important;
 }
 
 [data-testid="stSidebar"] {
